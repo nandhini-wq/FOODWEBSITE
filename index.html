@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<!-- saved from url=(0055)file:///C:/Users/nandh/Downloads/bitedash-tracking.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BiteDash Kitchen | Order Fresh Food Online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./BiteDash Kitchen _ Order Fresh Food Online_files/css2" rel="stylesheet">
+<style>
+:root{
+  --charcoal:#231a16;
+  --charcoal-2:#2f231d;
+  --cream:#fbf3e6;
+  --ivory:#fffaf1;
+  --chili:#d1462f;
+  --chili-deep:#a83320;
+  --turmeric:#e2a23b;
+  --curry:#5c7247;
+  --line: rgba(35,26,22,0.12);
+  --shadow-soft: 0 10px 30px rgba(35,26,22,0.10);
+  --shadow-lift: 0 18px 40px rgba(35,26,22,0.18);
+  --radius: 18px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--cream);
+  color:var(--charcoal);
+  line-height:1.55;
+  padding-bottom:60px;
+  overflow-x:hidden;
+}
+h1,h2,h3{font-family:'Fraunces',serif;}
+::selection{background:var(--turmeric);color:var(--charcoal);}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;}
+}
+
+/* ---------- top nav ---------- */
+.topnav{
+  position:sticky;top:0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 5vw;
+  background:rgba(35,26,22,0.92);
+  backdrop-filter:blur(8px);
+  color:var(--ivory);
+  transition:padding 0.25s ease;
+}
+.topnav.shrink{padding:9px 5vw;}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem;letter-spacing:0.02em;}
+.brand .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:conic-gradient(from 210deg, var(--chili), var(--turmeric), var(--chili));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-weight:900;color:var(--charcoal);
+  animation:spin-slow 12s linear infinite;
+}
+@keyframes spin-slow{to{transform:rotate(360deg);}}
+.nav-links{display:flex;gap:26px;font-weight:600;font-size:0.92rem;}
+.nav-links a{color:var(--ivory);text-decoration:none;opacity:0.85;position:relative;padding-bottom:3px;}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--turmeric);transition:width .25s ease;}
+.nav-links a:hover{opacity:1;}
+.nav-links a:hover::after{width:100%;}
+.nav-right{display:flex;align-items:center;gap:12px;}
+.track-pill{
+  display:flex;align-items:center;gap:6px;
+  background:rgba(226,162,59,0.16);color:var(--turmeric);border:1px solid rgba(226,162,59,0.4);
+  padding:8px 14px;border-radius:100px;font-weight:700;font-size:0.8rem;cursor:pointer;
+  transition:background .2s ease; display:none;
+}
+.track-pill.show{display:flex;}
+.track-pill:hover{background:rgba(226,162,59,0.28);}
+.track-pill .live-dot{width:6px;height:6px;border-radius:50%;background:var(--turmeric);animation:pulse-dot 1.6s ease-in-out infinite;}
+.cart-btn{
+  display:flex;align-items:center;gap:8px;
+  background:var(--chili);color:var(--ivory);border:none;
+  padding:10px 18px;border-radius:100px;font-weight:700;cursor:pointer;
+  font-size:0.92rem;position:relative;transition:transform .18s ease, background .2s ease;
+}
+.cart-btn:hover{background:var(--chili-deep);transform:translateY(-2px);}
+.cart-count{
+  background:var(--ivory);color:var(--chili-deep);border-radius:50%;
+  width:22px;height:22px;display:flex;align-items:center;justify-content:center;
+  font-size:0.78rem;font-weight:800;transition:transform .25s cubic-bezier(.34,1.56,.64,1);
+}
+.cart-count.bump{animation:bump .35s cubic-bezier(.34,1.56,.64,1);}
+@keyframes bump{0%{transform:scale(1);}40%{transform:scale(1.5);}100%{transform:scale(1);}}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  min-height:78vh;
+  display:flex;align-items:center;
+  padding:0 5vw;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(226,162,59,0.35), transparent 45%),
+    radial-gradient(circle at 10% 80%, rgba(209,70,47,0.35), transparent 40%),
+    var(--charcoal);
+  color:var(--ivory);
+  overflow:hidden;
+}
+.hero::before{
+  content:'';
+  position:absolute;inset:0;
+  background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=60');
+  background-size:cover;background-position:center;
+  opacity:0.22;
+  mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;max-width:640px;animation:rise 0.9s cubic-bezier(.2,.8,.2,1) both;}
+@keyframes rise{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--turmeric);font-weight:700;margin-bottom:18px;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--chili);animation:pulse-dot 1.8s ease-in-out infinite;}
+@keyframes pulse-dot{0%,100%{box-shadow:0 0 0 0 rgba(209,70,47,0.6);}70%{box-shadow:0 0 0 8px rgba(209,70,47,0);}}
+.hero h1{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.06;font-weight:700;margin-bottom:18px;}
+.hero h1 em{font-style:italic;color:var(--turmeric);}
+.hero p{font-size:1.08rem;opacity:0.85;max-width:480px;margin-bottom:30px;}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
+.btn-primary{
+  background:var(--chili);color:var(--ivory);border:none;
+  padding:14px 26px;border-radius:100px;font-weight:700;font-size:0.98rem;
+  cursor:pointer;transition:transform .2s ease, box-shadow .2s ease;
+  box-shadow:var(--shadow-soft);
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);}
+.btn-ghost{
+  background:transparent;color:var(--ivory);border:1.5px solid rgba(255,250,241,0.4);
+  padding:14px 26px;border-radius:100px;font-weight:700;font-size:0.98rem;cursor:pointer;
+  transition:border-color .2s ease, background .2s ease;
+}
+.btn-ghost:hover{border-color:var(--ivory);background:rgba(255,250,241,0.08);}
+.hero-stats{display:flex;gap:34px;margin-top:44px;}
+.hero-stats div{display:flex;flex-direction:column;}
+.hero-stats strong{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--turmeric);}
+.hero-stats span{font-size:0.78rem;opacity:0.75;}
+
+/* ---------- section shell ---------- */
+.section-wrap{max-width:1180px;margin:0 auto;padding:70px 5vw 0;}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:30px;gap:20px;flex-wrap:wrap;}
+.section-head h2{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:600;}
+.section-head p{color:#6b5c50;max-width:420px;font-size:0.95rem;}
+
+/* ---------- category tabs ---------- */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px;}
+.tab{
+  border:1.5px solid var(--line);background:var(--ivory);
+  padding:9px 18px;border-radius:100px;font-weight:600;font-size:0.87rem;
+  cursor:pointer;transition:all .2s ease;color:var(--charcoal-2);
+}
+.tab:hover{border-color:var(--chili);}
+.tab.active{background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal);}
+
+/* ---------- menu grid ---------- */
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(255px,1fr));
+  gap:24px;
+}
+.dish-card{
+  background:var(--ivory);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow-soft);
+  border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  opacity:0;transform:translateY(24px);
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+.dish-card.in-view{animation:card-in .6s cubic-bezier(.2,.8,.2,1) forwards;}
+@keyframes card-in{to{opacity:1;transform:translateY(0);}}
+.dish-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lift);}
+.dish-media{position:relative;height:170px;overflow:hidden;}
+.dish-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.dish-card:hover .dish-media img{transform:scale(1.08);}
+.dish-badge{
+  position:absolute;top:10px;left:10px;
+  background:rgba(35,26,22,0.78);color:var(--ivory);
+  font-size:0.68rem;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;
+  padding:5px 10px;border-radius:100px;backdrop-filter:blur(3px);
+}
+.veg-dot{
+  position:absolute;top:10px;right:10px;width:20px;height:20px;border:2px solid;
+  border-radius:4px;display:flex;align-items:center;justify-content:center;background:var(--ivory);
+}
+.veg-dot::after{content:'';width:9px;height:9px;border-radius:50%;}
+.veg-dot.veg{border-color:var(--curry);}
+.veg-dot.veg::after{background:var(--curry);}
+.veg-dot.nonveg{border-color:var(--chili);}
+.veg-dot.nonveg::after{background:var(--chili);}
+.dish-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1;}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;}
+.dish-name{font-family:'Fraunces',serif;font-weight:600;font-size:1.12rem;}
+.dish-price{color:var(--chili-deep);font-weight:700;font-size:1.02rem;white-space:nowrap;}
+.dish-desc{font-size:0.83rem;color:#7a6a5d;flex:1;}
+.heat{display:flex;gap:3px;margin:2px 0 8px;}
+.heat span{font-size:0.72rem;opacity:0.25;}
+.heat span.lit{opacity:1;}
+.dish-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;}
+.qty-stepper{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:100px;overflow:hidden;}
+.qty-stepper button{
+  background:none;border:none;width:30px;height:30px;font-size:1rem;font-weight:700;
+  cursor:pointer;color:var(--charcoal);transition:background .15s ease;
+}
+.qty-stepper button:hover{background:var(--cream);}
+.qty-stepper .qty-val{width:26px;text-align:center;font-weight:700;font-size:0.9rem;}
+.add-btn{
+  background:var(--charcoal);color:var(--ivory);border:none;
+  padding:9px 16px;border-radius:100px;font-weight:700;font-size:0.82rem;
+  cursor:pointer;transition:background .2s ease, transform .15s ease;
+  display:flex;align-items:center;gap:6px;
+}
+.add-btn:hover{background:var(--chili);}
+.add-btn.added{background:var(--curry);}
+.add-btn.pulse{animation:add-pulse .4s ease;}
+@keyframes add-pulse{0%{transform:scale(1);}50%{transform:scale(0.92);}100%{transform:scale(1);}}
+
+/* ---------- customer + cart layout ---------- */
+.order-shell{
+  display:grid;grid-template-columns:1.15fr 0.85fr;gap:28px;
+  margin-top:70px;align-items:start;
+}
+@media (max-width:860px){.order-shell{grid-template-columns:1fr;}}
+.panel{
+  background:var(--ivory);border-radius:var(--radius);padding:26px 26px 30px;
+  box-shadow:var(--shadow-soft);border:1px solid var(--line);
+}
+.panel h2{font-size:1.4rem;font-weight:600;margin-bottom:18px;}
+.field{margin-bottom:16px;}
+.field label{display:block;font-weight:700;font-size:0.82rem;margin-bottom:6px;color:var(--charcoal-2);}
+.field input,.field textarea{
+  width:100%;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);
+  font-size:0.95rem;font-family:'Inter',sans-serif;background:var(--cream);
+  transition:border-color .2s ease, background .2s ease;
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--chili);background:var(--ivory);}
+.field textarea{resize:vertical;min-height:80px;}
+.field-error{color:var(--chili-deep);font-size:0.78rem;margin-top:4px;display:none;}
+
+.cart-panel{position:sticky;top:100px;}
+.cart-list{display:flex;flex-direction:column;gap:12px;max-height:280px;overflow-y:auto;margin-bottom:16px;}
+.cart-empty{color:#9a8b7d;font-size:0.9rem;text-align:center;padding:30px 0;}
+.cart-item{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  padding:10px 0;border-bottom:1px dashed var(--line);
+  animation:item-in .3s ease both;
+}
+@keyframes item-in{from{opacity:0;transform:translateX(12px);}to{opacity:1;transform:translateX(0);}}
+.cart-item-name{font-weight:600;font-size:0.9rem;}
+.cart-item-meta{font-size:0.78rem;color:#8a7b6d;}
+.cart-item-price{font-weight:700;color:var(--chili-deep);font-size:0.9rem;}
+.cart-totals{border-top:1.5px solid var(--line);padding-top:14px;}
+.cart-totals .row{display:flex;justify-content:space-between;font-size:0.88rem;color:#6b5c50;margin-bottom:6px;}
+.cart-totals .row.grand{font-size:1.15rem;font-weight:800;color:var(--charcoal);margin-top:8px;}
+.place-order-btn{
+  width:100%;margin-top:18px;background:var(--chili);color:var(--ivory);border:none;
+  padding:15px;border-radius:100px;font-weight:800;font-size:1rem;cursor:pointer;
+  transition:transform .18s ease, background .2s ease;box-shadow:var(--shadow-soft);
+}
+.place-order-btn:hover{background:var(--chili-deep);transform:translateY(-2px);}
+.place-order-btn:active{transform:translateY(0) scale(0.98);}
+
+/* ---------- toast ---------- */
+.toast-stack{
+  position:fixed;bottom:26px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:10px;z-index:100;
+}
+.toast{
+  background:var(--charcoal);color:var(--ivory);padding:13px 22px;border-radius:100px;
+  font-weight:600;font-size:0.88rem;box-shadow:var(--shadow-lift);
+  opacity:0;transform:translateY(20px);pointer-events:none;
+  transition:all .3s cubic-bezier(.2,.8,.2,1);
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translateY(0);}
+.toast .chip{width:8px;height:8px;border-radius:50%;background:var(--turmeric);flex-shrink:0;}
+
+/* ---------- receipt / tracking modal ---------- */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(35,26,22,0.55);
+  display:none;align-items:center;justify-content:center;z-index:120;padding:20px;
+  backdrop-filter:blur(3px);
+}
+.modal-backdrop.show{display:flex;animation:fade-in .25s ease;}
+@keyframes fade-in{from{opacity:0;}to{opacity:1;}}
+.modal{
+  background:var(--ivory);border-radius:20px;max-width:440px;width:100%;
+  padding:32px 28px 28px;box-shadow:var(--shadow-lift);
+  animation:modal-in .35s cubic-bezier(.2,.8,.2,1);text-align:center;
+  max-height:88vh;overflow-y:auto;
+}
+@keyframes modal-in{from{opacity:0;transform:scale(0.9) translateY(20px);}to{opacity:1;transform:scale(1) translateY(0);}}
+.check-circle{
+  width:64px;height:64px;border-radius:50%;background:var(--curry);
+  display:flex;align-items:center;justify-content:center;margin:0 auto 18px;
+  animation:pop .5s cubic-bezier(.34,1.56,.64,1) both .1s;
+}
+@keyframes pop{from{transform:scale(0);}to{transform:scale(1);}}
+.check-circle svg{width:30px;height:30px;stroke:var(--ivory);}
+.modal h3{font-size:1.4rem;margin-bottom:6px;}
+.modal p.sub{color:#8a7b6d;font-size:0.88rem;margin-bottom:20px;}
+.order-id-chip{
+  display:inline-block;background:var(--cream);border:1px dashed var(--line);
+  padding:5px 14px;border-radius:100px;font-size:0.78rem;font-weight:700;color:var(--charcoal-2);
+  margin-bottom:20px;
+}
+
+.progress-steps{display:flex;flex-direction:column;gap:0;text-align:left;margin-bottom:22px;}
+.p-step{display:flex;gap:14px;position:relative;padding-bottom:26px;}
+.p-step:last-child{padding-bottom:0;}
+.p-step-line{
+  position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--line);
+}
+.p-step:last-child .p-step-line{display:none;}
+.p-step.done .p-step-line{background:var(--curry);}
+.p-step-dot{
+  width:32px;height:32px;border-radius:50%;background:var(--cream);border:2px solid var(--line);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;z-index:1;
+  transition:all .3s ease;
+}
+.p-step.done .p-step-dot{background:var(--curry);border-color:var(--curry);}
+.p-step.active .p-step-dot{background:var(--turmeric);border-color:var(--turmeric);animation:pulse-ring 1.4s ease-in-out infinite;}
+@keyframes pulse-ring{0%,100%{box-shadow:0 0 0 0 rgba(226,162,59,0.45);}70%{box-shadow:0 0 0 7px rgba(226,162,59,0);}}
+.p-step-dot svg{width:15px;height:15px;stroke:var(--ivory);opacity:0;transition:opacity .2s ease;}
+.p-step.done .p-step-dot svg{opacity:1;}
+.p-step-dot .spinner{width:12px;height:12px;border:2px solid rgba(255,250,241,0.5);border-top-color:var(--ivory);border-radius:50%;opacity:0;animation:spin-slow 0.9s linear infinite;}
+.p-step.active .p-step-dot .spinner{opacity:1;}
+.p-step-text{padding-top:5px;}
+.p-step-title{font-weight:700;font-size:0.92rem;color:#b0a294;}
+.p-step.done .p-step-title,.p-step.active .p-step-title{color:var(--charcoal);}
+.p-step-time{font-size:0.75rem;color:#a89a8c;margin-top:2px;}
+
+.receipt-box{
+  background:var(--charcoal);color:#e6d9cc;font-family:'Courier New',monospace;
+  padding:18px;border-radius:12px;text-align:left;font-size:0.85rem;white-space:pre-wrap;line-height:1.6;
+  margin-bottom:6px;
+}
+.modal-btn-row{display:flex;gap:10px;margin-top:20px;}
+.modal-close{
+  flex:1;background:var(--charcoal);color:var(--ivory);border:none;
+  padding:12px 20px;border-radius:100px;font-weight:700;cursor:pointer;transition:background .2s ease;
+}
+.modal-close:hover{background:var(--chili);}
+.modal-close.secondary{background:transparent;color:var(--charcoal);border:1.5px solid var(--line);}
+.modal-close.secondary:hover{background:var(--cream);}
+
+/* ---------- floating tracker widget ---------- */
+.tracker-widget{
+  position:fixed;left:22px;bottom:22px;z-index:90;
+  background:var(--ivory);border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow-lift);padding:16px 18px;width:270px;
+  transform:translateY(140%);opacity:0;transition:all .4s cubic-bezier(.2,.8,.2,1);
+}
+.tracker-widget.show{transform:translateY(0);opacity:1;}
+.tw-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;}
+.tw-label{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:700;color:var(--turmeric);display:flex;align-items:center;gap:6px;}
+.tw-close{background:none;border:none;cursor:pointer;color:#b0a294;font-size:1rem;line-height:1;padding:2px;}
+.tw-status{font-weight:700;font-size:0.95rem;margin-bottom:10px;font-family:'Fraunces',serif;}
+.tw-bar{height:6px;border-radius:100px;background:var(--cream);overflow:hidden;margin-bottom:6px;}
+.tw-bar-fill{height:100%;background:linear-gradient(90deg,var(--turmeric),var(--curry));border-radius:100px;transition:width .5s ease;}
+.tw-sub{font-size:0.76rem;color:#8a7b6d;cursor:pointer;text-decoration:underline;text-underline-offset:2px;}
+
+footer{text-align:center;padding:60px 5vw 0;color:#9a8b7d;font-size:0.85rem;}
+footer strong{color:var(--charcoal);}
+
+@media (max-width:520px){
+  .tracker-widget{left:12px;right:12px;bottom:12px;width:auto;}
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav" id="topnav">
+  <div class="brand"><span class="mark">B</span> BiteDash</div>
+  <div class="nav-links">
+    <a href="file:///C:/Users/nandh/Downloads/bitedash-tracking.html#menu">Menu</a>
+    <a href="file:///C:/Users/nandh/Downloads/bitedash-tracking.html#order">Checkout</a>
+  </div>
+  <div class="nav-right">
+    <button class="track-pill" id="navTrackPill" onclick="openTrackingModal()"><span class="live-dot"></span> Track order</button>
+    <button class="cart-btn" onclick="document.getElementById(&#39;order&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">
+      🛒 Cart <span class="cart-count" id="navCartCount">0</span>
+    </button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow"><span class="dot"></span> Kitchen open now · 25–35 min delivery</div>
+    <h1>Hot food, honest prices, <em>zero</em> waiting around.</h1>
+    <p>Twelve dishes, cooked fresh per order and dropped straight at your door — pick your plates, set the spice level, and we'll handle the rest.</p>
+    <div class="hero-ctas">
+      <button class="btn-primary" onclick="document.getElementById(&#39;menu&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">Browse the menu</button>
+      <button class="btn-ghost" onclick="document.getElementById(&#39;order&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">Go to checkout</button>
+    </div>
+    <div class="hero-stats">
+      <div><strong>12</strong><span>dishes on the menu</span></div>
+      <div><strong>30 min</strong><span>average delivery</span></div>
+      <div><strong>4.8★</strong><span>from 2,300+ orders</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="section-wrap" id="menu">
+  <div class="section-head">
+    <div>
+      <h2>Today's menu</h2>
+      <p>Tap a category to filter, set quantity, then add plates to your cart.</p>
+    </div>
+  </div>
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-cat="all">All</button>
+    <button class="tab" data-cat="starters">Starters</button>
+    <button class="tab" data-cat="mains">Mains</button>
+    <button class="tab" data-cat="fastfood">Fast Food</button>
+    <button class="tab" data-cat="desserts">Desserts</button>
+    <button class="tab" data-cat="drinks">Drinks</button>
+  </div>
+  <div class="menu-grid" id="menuGrid"><div class="dish-card" style="transition-delay: 0s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1603894584373-5ac82b2ae398" alt="Butter Chicken" loading="lazy">
+        <div class="dish-badge">Bestseller</div>
+        <div class="veg-dot nonveg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Butter Chicken</div>
+          <div class="dish-price">₹280</div>
+        </div>
+        <div class="dish-desc">Slow-simmered tomato gravy, cream, tender chicken.</div>
+        <div class="heat"><span class="lit">🌶️</span><span class="lit">🌶️</span><span class="">🌶️</span></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(1,-1)">−</button>
+            <span class="qty-val" id="qtyval-1">1</span>
+            <button type="button" onclick="stepQty(1,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-1" onclick="addToCart(1)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.04s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1599487488170-d11ec9c172f0" alt="Paneer Tikka" loading="lazy">
+        <div class="dish-badge">Chef's pick</div>
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Paneer Tikka</div>
+          <div class="dish-price">₹220</div>
+        </div>
+        <div class="dish-desc">Char-grilled cottage cheese, smoky masala marinade.</div>
+        <div class="heat"><span class="lit">🌶️</span><span class="lit">🌶️</span><span class="">🌶️</span></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(2,-1)">−</button>
+            <span class="qty-val" id="qtyval-2">1</span>
+            <button type="button" onclick="stepQty(2,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-2" onclick="addToCart(2)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.08s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1563379091339-03b21ab4a4f8" alt="Chicken Biryani" loading="lazy">
+        <div class="dish-badge">Bestseller</div>
+        <div class="veg-dot nonveg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Chicken Biryani</div>
+          <div class="dish-price">₹260</div>
+        </div>
+        <div class="dish-desc">Layered basmati, saffron, slow-cooked spiced chicken.</div>
+        <div class="heat"><span class="lit">🌶️</span><span class="lit">🌶️</span><span class="">🌶️</span></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(3,-1)">−</button>
+            <span class="qty-val" id="qtyval-3">1</span>
+            <button type="button" onclick="stepQty(3,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-3" onclick="addToCart(3)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.12s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1601050690597-df0568f70950" alt="Veg Samosa (2 pcs)" loading="lazy">
+        
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Veg Samosa (2 pcs)</div>
+          <div class="dish-price">₹60</div>
+        </div>
+        <div class="dish-desc">Crisp pastry, spiced potato and pea filling.</div>
+        <div class="heat"><span class="lit">🌶️</span><span class="">🌶️</span><span class="">🌶️</span></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(4,-1)">−</button>
+            <span class="qty-val" id="qtyval-4">1</span>
+            <button type="button" onclick="stepQty(4,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-4" onclick="addToCart(4)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.16s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1568901346375-23c9450c58cd" alt="Classic Cheese Burger" loading="lazy">
+        
+        <div class="veg-dot nonveg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Classic Cheese Burger</div>
+          <div class="dish-price">₹150</div>
+        </div>
+        <div class="dish-desc">Grilled patty, melted cheddar, house sauce, brioche bun.</div>
+        <div class="heat"><span class="lit">🌶️</span><span class="">🌶️</span><span class="">🌶️</span></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(5,-1)">−</button>
+            <span class="qty-val" id="qtyval-5">1</span>
+            <button type="button" onclick="stepQty(5,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-5" onclick="addToCart(5)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.2s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1513104890138-7c749659a591" alt="Margherita Pizza" loading="lazy">
+        
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Margherita Pizza</div>
+          <div class="dish-price">₹260</div>
+        </div>
+        <div class="dish-desc">Wood-fired base, San Marzano tomato, fresh mozzarella.</div>
+        <div style="height:6px"></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(6,-1)">−</button>
+            <span class="qty-val" id="qtyval-6">1</span>
+            <button type="button" onclick="stepQty(6,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-6" onclick="addToCart(6)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.24s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1573080496219-bb080dd4f877" alt="Peri Peri Fries" loading="lazy">
+        
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Peri Peri Fries</div>
+          <div class="dish-price">₹90</div>
+        </div>
+        <div class="dish-desc">Crisp-cut fries tossed in smoky peri peri spice.</div>
+        <div class="heat"><span class="lit">🌶️</span><span class="lit">🌶️</span><span class="">🌶️</span></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(7,-1)">−</button>
+            <span class="qty-val" id="qtyval-7">1</span>
+            <button type="button" onclick="stepQty(7,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-7" onclick="addToCart(7)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.28s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1553909489-cd47e0907980" alt="Club Sandwich" loading="lazy">
+        
+        <div class="veg-dot nonveg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Club Sandwich</div>
+          <div class="dish-price">₹130</div>
+        </div>
+        <div class="dish-desc">Triple-stacked bread, grilled chicken, egg, veggies.</div>
+        <div style="height:6px"></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(8,-1)">−</button>
+            <span class="qty-val" id="qtyval-8">1</span>
+            <button type="button" onclick="stepQty(8,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-8" onclick="addToCart(8)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.32s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1512621776951-a57141f2eefd" alt="Garden Fresh Salad" loading="lazy">
+        <div class="dish-badge">Light</div>
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Garden Fresh Salad</div>
+          <div class="dish-price">₹140</div>
+        </div>
+        <div class="dish-desc">Crisp greens, cherry tomato, cucumber, citrus dressing.</div>
+        <div style="height:6px"></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(9,-1)">−</button>
+            <span class="qty-val" id="qtyval-9">1</span>
+            <button type="button" onclick="stepQty(9,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-9" onclick="addToCart(9)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.36s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1585032226651-759b368d7246" alt="Hakka Noodles" loading="lazy">
+        
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Hakka Noodles</div>
+          <div class="dish-price">₹180</div>
+        </div>
+        <div class="dish-desc">Wok-tossed noodles, crunchy veggies, soy-garlic glaze.</div>
+        <div class="heat"><span class="lit">🌶️</span><span class="">🌶️</span><span class="">🌶️</span></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(10,-1)">−</button>
+            <span class="qty-val" id="qtyval-10">1</span>
+            <button type="button" onclick="stepQty(10,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-10" onclick="addToCart(10)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.4s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1606313564200-e75d5e30476c" alt="Chocolate Brownie" loading="lazy">
+        <div class="dish-badge">Sweet</div>
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Chocolate Brownie</div>
+          <div class="dish-price">₹110</div>
+        </div>
+        <div class="dish-desc">Fudgy dark chocolate brownie, warm and dense.</div>
+        <div style="height:6px"></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(11,-1)">−</button>
+            <span class="qty-val" id="qtyval-11">1</span>
+            <button type="button" onclick="stepQty(11,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-11" onclick="addToCart(11)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.44s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1613478223719-2ab802602423" alt="Fresh Fruit Juice" loading="lazy">
+        
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Fresh Fruit Juice</div>
+          <div class="dish-price">₹70</div>
+        </div>
+        <div class="dish-desc">Seasonal fruit, cold-pressed, no added sugar.</div>
+        <div style="height:6px"></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(12,-1)">−</button>
+            <span class="qty-val" id="qtyval-12">1</span>
+            <button type="button" onclick="stepQty(12,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-12" onclick="addToCart(12)">Add</button>
+        </div>
+      </div>
+    </div><div class="dish-card" style="transition-delay: 0.48s;">
+      <div class="dish-media">
+        <img src="./BiteDash Kitchen _ Order Fresh Food Online_files/photo-1517701604599-bb29b565090c" alt="Masala Cold Coffee" loading="lazy">
+        
+        <div class="veg-dot veg"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">Masala Cold Coffee</div>
+          <div class="dish-price">₹90</div>
+        </div>
+        <div class="dish-desc">Chilled espresso blend, milk, a hint of spice.</div>
+        <div style="height:6px"></div>
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(13,-1)">−</button>
+            <span class="qty-val" id="qtyval-13">1</span>
+            <button type="button" onclick="stepQty(13,1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-13" onclick="addToCart(13)">Add</button>
+        </div>
+      </div>
+    </div></div>
+</div>
+
+<div class="section-wrap" id="order">
+  <div class="order-shell">
+    <div class="panel">
+      <h2>Delivery details</h2>
+      <form id="orderForm">
+        <div class="field">
+          <label for="custName">Full name</label>
+          <input type="text" id="custName" placeholder="e.g. Priya Raman" required="">
+          <div class="field-error" id="errName">Please enter your name.</div>
+        </div>
+        <div class="field">
+          <label for="custMobile">Mobile number</label>
+          <input type="tel" id="custMobile" placeholder="10-digit mobile number" required="" maxlength="10">
+          <div class="field-error" id="errMobile">Enter a valid 10-digit mobile number.</div>
+        </div>
+        <div class="field">
+          <label for="custAddress">Delivery address</label>
+          <textarea id="custAddress" placeholder="House / street / area / city" required=""></textarea>
+          <div class="field-error" id="errAddress">Please enter your delivery address.</div>
+        </div>
+        <div class="field">
+          <label for="custNote">Cooking notes (optional)</label>
+          <input type="text" id="custNote" placeholder="e.g. less spicy, no onion">
+        </div>
+      </form>
+    </div>
+
+    <div class="panel cart-panel">
+      <h2>Order summary</h2>
+      <div class="cart-list" id="cartList"><div class="cart-empty" id="cartEmpty">Your cart is empty — add a dish to get started.</div></div>
+      <div class="cart-totals">
+        <div class="row"><span>Subtotal</span><span id="sumSubtotal">₹0</span></div>
+        <div class="row"><span>Delivery fee</span><span id="sumDelivery">₹0</span></div>
+        <div class="row grand"><span>Total</span><span id="sumTotal">₹0</span></div>
+      </div>
+      <button class="place-order-btn" onclick="placeOrder()">Place order</button>
+    </div>
+  </div>
+</div>
+
+<footer>Made with care by <strong>BiteDash Kitchen</strong> · Fresh, hot, delivered.</footer>
+
+<div class="toast-stack" id="toastStack"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" id="modalContent">
+    <div class="check-circle"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+    <h3>Order placed!</h3>
+    <p class="sub" id="modalSub">Your food is on its way to the kitchen queue.</p>
+    <div class="order-id-chip" id="orderIdChip">Order #0000</div>
+
+    <div class="progress-steps" id="progressSteps"></div>
+
+    <div class="receipt-box" id="receiptBox"></div>
+    <div class="modal-btn-row">
+      <button class="modal-close secondary" onclick="closeModalKeepTracking()">Keep tracking</button>
+      <button class="modal-close" onclick="closeModal()">Done</button>
+    </div>
+  </div>
+</div>
+
+<div class="tracker-widget" id="trackerWidget">
+  <div class="tw-top">
+    <span class="tw-label"><span class="live-dot" style="width:6px;height:6px;border-radius:50%;background:var(--turmeric);animation:pulse-dot 1.6s ease-in-out infinite;display:inline-block;"></span> Live order</span>
+    <button class="tw-close" onclick="hideTrackerWidget()">✕</button>
+  </div>
+  <div class="tw-status" id="twStatus">Order placed</div>
+  <div class="tw-bar"><div class="tw-bar-fill" id="twBarFill" style="width:0%"></div></div>
+  <div class="tw-sub" onclick="openTrackingModal()">View details</div>
+</div>
+
+<script>
+const DISHES = [
+  {id:1,name:"Butter Chicken",cat:"mains",veg:false,price:280,heat:2,img:"https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=500&q=70",desc:"Slow-simmered tomato gravy, cream, tender chicken.",badge:"Bestseller"},
+  {id:2,name:"Paneer Tikka",cat:"starters",veg:true,price:220,heat:2,img:"https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=500&q=70",desc:"Char-grilled cottage cheese, smoky masala marinade.",badge:"Chef's pick"},
+  {id:3,name:"Chicken Biryani",cat:"mains",veg:false,price:260,heat:2,img:"https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=500&q=70",desc:"Layered basmati, saffron, slow-cooked spiced chicken.",badge:"Bestseller"},
+  {id:4,name:"Veg Samosa (2 pcs)",cat:"starters",veg:true,price:60,heat:1,img:"https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=500&q=70",desc:"Crisp pastry, spiced potato and pea filling.",badge:null},
+  {id:5,name:"Classic Cheese Burger",cat:"fastfood",veg:false,price:150,heat:1,img:"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=70",desc:"Grilled patty, melted cheddar, house sauce, brioche bun.",badge:null},
+  {id:6,name:"Margherita Pizza",cat:"fastfood",veg:true,price:260,heat:0,img:"https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=70",desc:"Wood-fired base, San Marzano tomato, fresh mozzarella.",badge:null},
+  {id:7,name:"Peri Peri Fries",cat:"fastfood",veg:true,price:90,heat:2,img:"https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=70",desc:"Crisp-cut fries tossed in smoky peri peri spice.",badge:null},
+  {id:8,name:"Club Sandwich",cat:"fastfood",veg:false,price:130,heat:0,img:"https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=500&q=70",desc:"Triple-stacked bread, grilled chicken, egg, veggies.",badge:null},
+  {id:9,name:"Garden Fresh Salad",cat:"starters",veg:true,price:140,heat:0,img:"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=500&q=70",desc:"Crisp greens, cherry tomato, cucumber, citrus dressing.",badge:"Light"},
+  {id:10,name:"Hakka Noodles",cat:"mains",veg:true,price:180,heat:1,img:"https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=500&q=70",desc:"Wok-tossed noodles, crunchy veggies, soy-garlic glaze.",badge:null},
+  {id:11,name:"Chocolate Brownie",cat:"desserts",veg:true,price:110,heat:0,img:"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=70",desc:"Fudgy dark chocolate brownie, warm and dense.",badge:"Sweet"},
+  {id:12,name:"Fresh Fruit Juice",cat:"drinks",veg:true,price:70,heat:0,img:"https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=70",desc:"Seasonal fruit, cold-pressed, no added sugar.",badge:null},
+  {id:13,name:"Masala Cold Coffee",cat:"drinks",veg:true,price:90,heat:0,img:"https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=500&q=70",desc:"Chilled espresso blend, milk, a hint of spice.",badge:null},
+];
+
+const DELIVERY_FEE = 30;
+let cart = {}; // id -> qty
+let qtySelectors = {}; // id -> chosen qty before adding
+
+function renderMenu(filter){
+  const grid = document.getElementById('menuGrid');
+  grid.innerHTML = '';
+  const list = filter === 'all' ? DISHES : DISHES.filter(d => d.cat === filter);
+  list.forEach((d,i)=>{
+    qtySelectors[d.id] = qtySelectors[d.id] || 1;
+    const card = document.createElement('div');
+    card.className = 'dish-card';
+    card.style.transitionDelay = (i*0.04)+'s';
+    const heatDots = [0,1,2].map(n => `<span class="${n < d.heat ? 'lit':''}">🌶️</span>`).join('');
+    card.innerHTML = `
+      <div class="dish-media">
+        <img src="${d.img}" alt="${d.name}" loading="lazy">
+        ${d.badge ? `<div class="dish-badge">${d.badge}</div>` : ''}
+        <div class="veg-dot ${d.veg?'veg':'nonveg'}"></div>
+      </div>
+      <div class="dish-body">
+        <div class="dish-top">
+          <div class="dish-name">${d.name}</div>
+          <div class="dish-price">₹${d.price}</div>
+        </div>
+        <div class="dish-desc">${d.desc}</div>
+        ${d.heat>0 ? `<div class="heat">${heatDots}</div>` : `<div style="height:6px"></div>`}
+        <div class="dish-controls">
+          <div class="qty-stepper">
+            <button type="button" onclick="stepQty(${d.id},-1)">−</button>
+            <span class="qty-val" id="qtyval-${d.id}">${qtySelectors[d.id]}</span>
+            <button type="button" onclick="stepQty(${d.id},1)">+</button>
+          </div>
+          <button class="add-btn" id="addbtn-${d.id}" onclick="addToCart(${d.id})">Add</button>
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+  observeCards();
+}
+
+function stepQty(id, delta){
+  qtySelectors[id] = Math.max(1, (qtySelectors[id]||1) + delta);
+  document.getElementById('qtyval-'+id).textContent = qtySelectors[id];
+}
+
+function addToCart(id){
+  const qty = qtySelectors[id] || 1;
+  cart[id] = (cart[id] || 0) + qty;
+  const btn = document.getElementById('addbtn-'+id);
+  btn.textContent = 'Added ✓';
+  btn.classList.add('added','pulse');
+  setTimeout(()=>{ btn.classList.remove('pulse'); }, 400);
+  setTimeout(()=>{ btn.textContent='Add'; btn.classList.remove('added'); }, 1100);
+  const dish = DISHES.find(d=>d.id===id);
+  showToast(`${qty} × ${dish.name} added to cart`);
+  renderCart();
+  bumpNavCount();
+}
+
+function removeFromCart(id){
+  delete cart[id];
+  renderCart();
+  bumpNavCount();
+}
+
+function renderCart(){
+  const listEl = document.getElementById('cartList');
+  const ids = Object.keys(cart);
+  if(ids.length === 0){
+    listEl.innerHTML = '<div class="cart-empty" id="cartEmpty">Your cart is empty — add a dish to get started.</div>';
+  } else {
+    listEl.innerHTML = ids.map(id=>{
+      const d = DISHES.find(x=>x.id==id);
+      const qty = cart[id];
+      const subtotal = d.price * qty;
+      return `<div class="cart-item">
+        <div>
+          <div class="cart-item-name">${d.name}</div>
+          <div class="cart-item-meta">₹${d.price} × ${qty}</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div class="cart-item-price">₹${subtotal}</div>
+          <button onclick="removeFromCart(${id})" style="background:none;border:none;color:#b08b7a;cursor:pointer;font-size:1rem;">✕</button>
+        </div>
+      </div>`;
+    }).join('');
+  }
+  const subtotal = ids.reduce((sum,id)=> sum + DISHES.find(d=>d.id==id).price * cart[id], 0);
+  const delivery = ids.length ? DELIVERY_FEE : 0;
+  document.getElementById('sumSubtotal').textContent = '₹'+subtotal;
+  document.getElementById('sumDelivery').textContent = '₹'+delivery;
+  document.getElementById('sumTotal').textContent = '₹'+(subtotal+delivery);
+}
+
+function bumpNavCount(){
+  const totalQty = Object.values(cart).reduce((a,b)=>a+b,0);
+  const el = document.getElementById('navCartCount');
+  el.textContent = totalQty;
+  el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+}
+
+/* ---------------- toast (stacked, supports multiple messages) ---------------- */
+function showToast(msg){
+  const stack = document.getElementById('toastStack');
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.innerHTML = `<span class="chip"></span><span>${msg}</span>`;
+  stack.appendChild(el);
+  requestAnimationFrame(()=> el.classList.add('show'));
+  setTimeout(()=>{
+    el.classList.remove('show');
+    setTimeout(()=> el.remove(), 320);
+  }, 3200);
+}
+
+function validateField(id, errId, testFn){
+  const val = document.getElementById(id).value.trim();
+  const ok = testFn(val);
+  document.getElementById(errId).style.display = ok ? 'none' : 'block';
+  return ok;
+}
+
+/* ---------------- order tracking ---------------- */
+const STAGES = [
+  {key:'placed', title:'Order placed', note:"We've received your order."},
+  {key:'confirmed', title:'Confirmed by kitchen', note:'The kitchen has confirmed your order.'},
+  {key:'preparing', title:'Preparing your food', note:'Your food is being cooked fresh.'},
+  {key:'out', title:'Out for delivery', note:'Your delivery partner is on the way.'},
+  {key:'delivered', title:'Delivered', note:'Enjoy your meal!'},
+];
+let currentOrder = null; // {id, stage, times, timer}
+
+function formatClock(d){
+  return d.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+}
+
+function buildStageTimes(){
+  const now = new Date();
+  const times = [now];
+  const gaps = [4,6,7,5]; // minutes between subsequent stages (display only, sim runs faster)
+  let acc = 0;
+  for(let i=0;i<gaps.length;i++){
+    acc += gaps[i];
+    times.push(new Date(now.getTime() + acc*60000));
+  }
+  return times;
+}
+
+function renderProgress(){
+  const wrap = document.getElementById('progressSteps');
+  wrap.innerHTML = STAGES.map((s,i)=>{
+    let cls = '';
+    if(i < currentOrder.stage) cls = 'done';
+    else if(i === currentOrder.stage) cls = 'active';
+    const isLast = i === STAGES.length -1;
+    const timeLabel = i <= currentOrder.stage ? formatClock(currentOrder.times[i]) : `~${formatClock(currentOrder.times[i])}`;
+    return `<div class="p-step ${cls}">
+      <div>
+        <div class="p-step-dot">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span class="spinner"></span>
+        </div>
+        ${!isLast ? '<div class="p-step-line"></div>' : ''}
+      </div>
+      <div class="p-step-text">
+        <div class="p-step-title">${s.title}</div>
+        <div class="p-step-time">${timeLabel}</div>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('modalSub').textContent = STAGES[currentOrder.stage].note;
+
+  const pct = ((currentOrder.stage) / (STAGES.length-1)) * 100;
+  document.getElementById('twStatus').textContent = STAGES[currentOrder.stage].title;
+  document.getElementById('twBarFill').style.width = pct + '%';
+}
+
+function advanceOrder(){
+  if(!currentOrder || currentOrder.stage >= STAGES.length -1) return;
+  currentOrder.stage++;
+  renderProgress();
+  const stage = STAGES[currentOrder.stage];
+  showToast(`Order #${currentOrder.id} — ${stage.title}`);
+
+  if(currentOrder.stage === STAGES.length -1){
+    clearInterval(currentOrder.timer);
+    document.getElementById('navTrackPill').classList.remove('show');
+    setTimeout(()=> hideTrackerWidget(), 6000);
+  }
+}
+
+function startOrderTracking(orderId){
+  currentOrder = {
+    id: orderId,
+    stage: 0,
+    times: buildStageTimes(),
+    timer: null,
+  };
+  renderProgress();
+  showTrackerWidget();
+  document.getElementById('navTrackPill').classList.add('show');
+  currentOrder.timer = setInterval(advanceOrder, 5000);
+}
+
+function showTrackerWidget(){
+  document.getElementById('trackerWidget').classList.add('show');
+}
+function hideTrackerWidget(){
+  document.getElementById('trackerWidget').classList.remove('show');
+}
+
+function openTrackingModal(){
+  if(!currentOrder) return;
+  document.getElementById('modalBackdrop').classList.add('show');
+}
+
+function closeModalKeepTracking(){
+  document.getElementById('modalBackdrop').classList.remove('show');
+  if(currentOrder && currentOrder.stage < STAGES.length-1){
+    showTrackerWidget();
+  }
+}
+
+function closeModal(){
+  document.getElementById('modalBackdrop').classList.remove('show');
+  cart = {};
+  renderCart();
+  bumpNavCount();
+  document.getElementById('orderForm').reset();
+  if(currentOrder && currentOrder.stage < STAGES.length-1){
+    showTrackerWidget();
+  }
+}
+
+function placeOrder(){
+  const nameOk = validateField('custName','errName', v=>v.length>0);
+  const mobileOk = validateField('custMobile','errMobile', v=>/^[0-9]{10}$/.test(v));
+  const addressOk = validateField('custAddress','errAddress', v=>v.length>0);
+
+  if(Object.keys(cart).length === 0){
+    showToast('Add at least one dish before checking out');
+    return;
+  }
+  if(!nameOk || !mobileOk || !addressOk){
+    showToast('Please fix the highlighted fields');
+    return;
+  }
+
+  const name = document.getElementById('custName').value.trim();
+  const note = document.getElementById('custNote').value.trim();
+  const ids = Object.keys(cart);
+  let lines = '';
+  let subtotal = 0;
+  ids.forEach(id=>{
+    const d = DISHES.find(x=>x.id==id);
+    const qty = cart[id];
+    const line = d.price * qty;
+    subtotal += line;
+    lines += `${d.name.padEnd(22,' ')} x${qty}  ₹${line}\n`;
+  });
+  const total = subtotal + DELIVERY_FEE;
+
+  const orderId = Math.floor(1000 + Math.random()*9000);
+  document.getElementById('orderIdChip').textContent = `Order #${orderId}`;
+
+  let receipt = `Customer: ${name}\n`;
+  if(note) receipt += `Note: ${note}\n`;
+  receipt += `----------------------------\n`;
+  receipt += lines;
+  receipt += `----------------------------\n`;
+  receipt += `Delivery Fee        ₹${DELIVERY_FEE}\n`;
+  receipt += `Grand Total         ₹${total}\n\n`;
+  receipt += `Thank you for ordering with BiteDash!`;
+
+  document.getElementById('receiptBox').textContent = receipt;
+  document.getElementById('modalBackdrop').classList.add('show');
+
+  showToast(`Order #${orderId} placed successfully!`);
+  startOrderTracking(orderId);
+}
+
+/* tabs */
+document.getElementById('tabs').addEventListener('click', (e)=>{
+  if(!e.target.classList.contains('tab')) return;
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  e.target.classList.add('active');
+  renderMenu(e.target.dataset.cat);
+});
+
+/* nav shrink on scroll */
+window.addEventListener('scroll', ()=>{
+  document.getElementById('topnav').classList.toggle('shrink', window.scrollY > 60);
+});
+
+/* scroll reveal for cards */
+function observeCards(){
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('in-view');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+  document.querySelectorAll('.dish-card:not(.in-view)').forEach(c=>io.observe(c));
+}
+
+/* init */
+renderMenu('all');
+renderCart();
+</script>
+
+
+</body></html>
